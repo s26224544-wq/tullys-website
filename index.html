@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>My Tully's Life</title>
+	<link rel="stylesheet" type="text/css" href="css/style.css">
+	<style>
+	/* My new CSS */
+	#welcome {
+		text-align: center;
+		color: #6b3e26;
+		font-size: 30px;
+	}
+	#template-link {
+		display: block;
+		text-align: center;
+		font-size: 18px;
+		background: #fff3c4;
+		border: 3px dashed #d19a00;
+		border-radius: 15px;
+		padding: 12px;
+		margin: 10px 30px;
+	}
+	#picker {
+		background: #f3e3cf;
+		border: 3px solid #6b3e26;
+		border-radius: 15px;
+		padding: 20px;
+		margin: 20px 30px;
+		color: #3b2016;
+		font-size: 16px;
+	}
+	#picker button {
+		background: #6b3e26;
+		color: white;
+		padding: 10px 20px;
+		border: none;
+		border-radius: 20px;
+		font-size: 16px;
+	}
+	#picker button:hover {
+		background: #3b2016;
+	}
+	#featured div a img {
+		width: 180px;
+		height: 180px;
+		object-fit: cover;
+		border-radius: 50%;
+	}
+	#css-note {
+		text-align: center;
+		color: #2d6b3c;
+		font-size: 15px;
+	}
+</style>
+</head>
+<body>
+	<div id="page">
+		<div>
+			<div id="header">
+				<a href="index.html"><img src="images/my-logo.svg" alt="My Tully's Life logo"></a>
+				<ul>
+					<li class="current">
+						<a href="index.html">Home</a>
+					</li>
+					<li>
+						<a href="menu.html">Menu</a>
+					</li>
+					<li>
+						<a href="locations.html">Locations</a>
+					</li>
+					<li>
+						<a href="blog.html">Blog</a>
+					</li>
+					<li>
+						<a href="about.html">About Us</a>
+					</li>
+				</ul>
+			</div>
+			<div id="body">
+				<h2 id="welcome"></h2>
+
+<a id="template-link" href="https://freewebsitetemplates.com/preview/coffeewebsitetemplate/index.html" target="_blank">See the original template</a>
+
+<section id="picker">
+	<h2>My JavaScript Function: Tully's Drink Picker</h2>
+	<p>Your name: <input type="text" id="userName"></p>
+	<p>How do you feel?
+		<select id="mood">
+			<option>sleepy</option>
+			<option>tired</option>
+			<option>happy</option>
+			<option>cold</option>
+			<option>hungry</option>
+		</select>
+	</p>
+	<button onclick="pickDrink()">Choose my drink!</button>
+	<p id="result"></p>
+</section>
+
+<p id="css-note">My CSS changes: new colored boxes with round corners, a hover button, and round drink photos.</p>
+				<div id="figure">
+					<img src="images/headline-home.jpg" alt="Image">
+					<span id="home">My life at Tully's. <a href="about.html">Read more.</a></span>
+				</div>
+				<div id="featured">
+					<span class="whatshot"><a href="menu.html">See my drinks</a></span>
+					<div>
+						<a href="menu.html"><img src="images/coffee1.jpg" alt="Image"></a>
+						<a href="menu.html"><img src="images/coffee2.jpg" alt="Image"></a>
+						<a href="menu.html"><img src="images/coffee3.jpg" alt="Image"></a>
+					</div>
+				</div>
+				<div class="section">
+					<ul>
+						<li>
+							<a href="blog.html"><img src="images/coffee-ingredients.jpg" alt="Image"></a>
+							<h2><a href="menu.html">My top drinks</a></h2>
+							<p>
+							    Tully's has many drinks. I made a list of my top 6. Maybe you will find new favorite drinks.
+							</p>
+							<a href="blog.html" class="readmore">Read More</a>
+						</li>
+						<li>
+							<a href="blog.html"><img src="images/black-coffee.jpg" alt="Image"></a>
+							<h2><a href="blog.html">My break time</a></h2>
+							<p>
+								On my break, I always get a drink. I take photo every time and share it on my logo.
+							</p>
+							<a href="blog.html" class="readmore">Read More</a>
+						</li>
+						<li>
+							<a href="blog.html"><img src="images/chocolate.jpg" alt="Image"></a>
+							<h2><a href="about.html">About me</a></h2>
+							<p>
+								I am a University student, and I work part-time at Tully's. Come and read about me!
+							</p>
+							<a href="blog.html" class="readmore">Read More</a>
+						</li>
+					</ul>
+					<div>
+						<ul>
+							<li>
+								<h3><a href="blog.html">Break time drink #1</a></h3>
+								<span>5 December 2026</span>
+								<p>
+									A sweet drinks a after a busy rush. It gives me energy again.
+								</p>
+								<a href="blog.html" class="readmore">Read more</a>
+							</li>
+							<li>
+								<h3><a href="blog.html">Break time drink #2</a></h3>
+								<span>28 November 2026</span>
+								<p>
+									Cold outside, hot drink inside. Perfection. 
+								</p>
+								<a href="blog.html" class="readmore">Read more</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+			<div id="footer">
+				<div>
+					<a href="index.html"><img src="images/my-logo-small.svg" alt="My Tully's Life logo"></a>
+					<p class="footnote">
+						26224544<br>NARKHUU MUNKH OD
+					</p>
+				</div>
+				<div class="section">
+					<ul>
+						<li class="current">
+							<a href="index.html">Home</a>
+						</li>
+						<li>
+							<a href="menu.html">Menu</a>
+						</li>
+						<li>
+							<a href="locations.html">Locations</a>
+						</li>
+						<li>
+							<a href="blog.html">Blog</a>
+						</li>
+						<li>
+							<a href="about.html">About Us</a>
+						</li>
+					</ul>
+					<p>
+					This is my personal website for my class. It is not the official Tully's Coffee website.<br>
+					<a href="https://www.instagram.com/m7_odz?hvrq=eDR0ZjZyMXhlOWhl&utm_source=qr" target="_blank">My Instagram</a>
+					</p>
+				</div>
+			</div>
+		</div>
+	</div>
+<script>
+	// Welcome message (only on this page)
+	function showWelcome() {
+		document.getElementById("welcome").innerHTML = "Welcome to My Tully's Life! ☕";
+	}
+
+	// My function: picks a drink from the user's mood
+	function pickDrink() {
+		var name = document.getElementById("userName").value;
+		var mood = document.getElementById("mood").value;
+				if (name == "") {
+			name = "friend";
+		}
+		var drink;
+		if (mood == "sleepy") {
+			drink = "Hot Coffee";
+		} else if (mood == "tired") {
+			drink = "Hot Honey Milk Latte";
+		} else if (mood == "happy") {
+			drink = "Irish Latte";
+		} else if (mood == "hungry") {
+			drink = "Caffe Latte and a cake";
+		} else {
+			drink = "Hot Caramel Latte";
+		}
+		document.getElementById("result").innerHTML = "Hi " + name + "! Your drink is " + drink + " ☕";
+			document.getElementById("result").style.color = "#a0673f";
+		document.getElementById("result").style.fontSize = "22px";
+	}
+
+	window.onload = showWelcome;
+</script>
+</body>
+</html>
